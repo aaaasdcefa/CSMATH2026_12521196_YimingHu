@@ -1,0 +1,3 @@
+experiment,n_components,init,seed,final_log_likelihood,n_iter,converged,monotone,ari
+E3_well_separated_geometry,3,kmeans,31,-1411.8339142240736,5,True,True,1.0
+E3_anisotropic_overlap,3,kmeans,32,-2023.9547549528115,45,True,True,0.6833533950734568

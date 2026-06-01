@@ -1,0 +1,4 @@
+experiment,n_components,init,seed,final_log_likelihood,n_iter,converged,monotone,ari
+E4_wrong_k_K2,2,kmeans,42,-1749.0570562720313,12,True,True,0.6839685931157833
+E4_wrong_k_K3,3,kmeans,43,-1804.655382181321,63,True,True,0.3577505480181513
+E4_wrong_k_K4,4,kmeans,44,-1685.5232609870516,49,True,True,0.9530220890166335

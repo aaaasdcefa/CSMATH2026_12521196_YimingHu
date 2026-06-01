@@ -1,0 +1,2 @@
+experiment,n_components,init,seed,final_log_likelihood,n_iter,converged,monotone,ari
+E1_well_separated,3,kmeans,10,-1384.1468175035184,6,True,True,1.0

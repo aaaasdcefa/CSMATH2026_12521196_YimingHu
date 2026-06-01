@@ -1,0 +1,4 @@
+experiment,n_components,init,seed,final_log_likelihood,n_iter,converged,monotone,ari
+E5_overspecified_K2,2,kmeans,52,-1504.0797709290366,17,True,True,0.9505217337739809
+E5_overspecified_K3,3,kmeans,53,-1499.924513214206,17,True,True,0.7265410987463738
+E5_overspecified_K5,5,kmeans,55,-1491.9422763819498,81,True,True,0.41350432916606894
